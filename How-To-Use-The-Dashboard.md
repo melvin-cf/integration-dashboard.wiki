@@ -1,0 +1,1 @@
+The integration dashboard is designed to parse the latest rspec results (formatted in json) and display the results in an easy to read dashboard.
